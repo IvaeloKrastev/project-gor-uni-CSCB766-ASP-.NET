@@ -1,0 +1,16 @@
+.appdata/
+.dotnet/
+.localappdata/
+
+bin/
+obj/
+TestResults/
+
+client/node_modules/
+client/dist/
+
+*.user
+*.suo
+*.rsuser
+.vs/
+.idea/
